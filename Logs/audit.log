@@ -1,2 +1,4 @@
 {"timestamp": 1761321739.0812917, "token_hash": null, "risk_score": 80, "action": "allow", "model_version": null, "features": [300.0, 2.0, 1.0, 0.0]}
 {"timestamp": 1761321751.2260644, "token_hash": null, "risk_score": 80, "action": "allow", "model_version": null, "features": [12000.0, 0.05, 10.0, 1.0]}
+{"timestamp": 1761351718.769648, "token_hash": null, "risk_score": 80, "action": "allow", "model_version": null, "features": [300.0, 2.0, 1.0, 0.0]}
+{"timestamp": 1761351718.7746098, "token_hash": null, "risk_score": 80, "action": "allow", "model_version": null, "features": [12000.0, 0.05, 10.0, 1.0]}
